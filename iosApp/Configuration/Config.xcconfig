@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=Rocketassignment
+PRODUCT_BUNDLE_IDENTIFIER=hu.bme.aut.kovi.rocketassignment.Rocketassignment$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
