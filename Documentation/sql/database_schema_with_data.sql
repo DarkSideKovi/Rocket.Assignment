@@ -223,7 +223,7 @@ INSERT INTO `topics` (`id`, `consultant_id`, `student_id`, `title`, `description
 	('5a27878c-ec4d-4e11-8c8f-f7a663962c17', 'c2', 's4', 'Okosotthon-szenzorhálózat és energiafogyasztás-elemző platform fejlesztése', 'A téma célja egy IoT-rendszer megtervezése és megvalósítása, amely ESP32 mikrokontrollerekkel gyűjti a helyiségek hőmérséklet-, páratartalom- és áramfogyasztási adatait MQTT-protokollon keresztül.', 'TAKEN', 'Technológia', 'Önálló Laboratórium', NULL),
 	('90c7f64a-b655-43c9-899e-c12cbf9e2c26', 'c2', 's6', 'Valós idejű tömegközlekedési útvonaltervező és forgalom-előrejelző alkalmazás', 'A feladat egy nyílt GTFS- és GTFS-Realtime-adatfolyamokat feldolgozó mobilalkalmazás és háttérszolgáltatás elkészítése.', 'TAKEN', NULL, 'Önálló Laboratórium', 5),
 	('topic_1', 'c2', 's3', 'Egyetemi konzultáció-foglaló rendszer fejlesztése KMP alapon', 'A feladat egy modern, multiplatform (Android, iOS, Desktop) alkalmazás elkészítése Jetpack Compose és Ktor segítségével.', 'TAKEN', 'Szoftver', 'Szakdolgozat', 4),
-	('topic_2', 'c1', 's3', 'Automata bíráló rendszer mikroszolgáltatás architektúrában', 'Dokumentumok automatikus pontozása és elemzése gépi tanulási algoritmusok segítségével.', 'CLOSED', 'Szoftver', 'Szakdolgozat', NULL),
+	('topic_2', 'c1', NULL, 'Automata bíráló rendszer mikroszolgáltatás architektúrában', 'Dokumentumok automatikus pontozása és elemzése gépi tanulási algoritmusok segítségével.', 'AVAILABLE', 'Szoftver', 'Szakdolgozat', NULL),
 	('topic_3', 'c2', 's2', 'Okos naptár integráció viselkedéselemzéssel', 'Szabad időpontok automatikus kiajánlása gépi tanulással', 'TAKEN', 'Szoftver', 'Önálló Laboratórium', NULL);
 
 CREATE TABLE IF NOT EXISTS `users` (
@@ -252,7 +252,7 @@ INSERT INTO `users` (`id`, `name`, `email`, `password`, `role`, `department`, `a
 	('s2', '13', '13', '13', 'STUDENT', NULL, 'topic_3', 'c2'),
 	('s3', 'Dávid', 'david.hallgato@stud.bme.hu', '1234', 'STUDENT', NULL, 'topic_1', 'c2'),
 	('s4', '14', '14', '14', 'STUDENT', NULL, '5a27878c-ec4d-4e11-8c8f-f7a663962c17', 'c2'),
-	('s5', 'Roland', 'roland.hallgato@stud.bme.hu', '4321', 'STUDENT', NULL, NULL, 'c2'),
+	('s5', 'Roland', 'roland.hallgato@stud.bme.hu', '4321', 'STUDENT', NULL, NULL, NULL),
 	('s6', '16', '16', '16', 'STUDENT', NULL, '90c7f64a-b655-43c9-899e-c12cbf9e2c26', 'c2');
 
 /*!40103 SET TIME_ZONE=IFNULL(@OLD_TIME_ZONE, 'system') */;
